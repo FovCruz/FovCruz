@@ -1,6 +1,16 @@
 
 <a href="https://github.com/Lalit-Kumar-Badhotiya/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=4000&pause=50&color=41FF00&width=435&lines=nombre+=+'Fabian+Cruz';print+(f'Hola+soy+{nombre}!+👋"></a>
-<p align="justify">Entusiasta de la tecnología con interés en la automatización y la domótica, Ingeniero informático de profesión. Me gusta explorar nuevas tecnologías cloud y herramientas que permitan mejorar el flujo de trabajo en proyectos. Siempre estoy dispuesto a aprender y a compartir mis conocimientos.</p>
+<p align="justify">Soy Ingeniero en Informática, con formación en Arquitectura Cloud y desarrollo Full Stack Python/Django. Cuento con más de dos años de experiencia en desarrollo de soluciones digitales, administración de infraestructura tecnológica y automatización de procesos.
+
+Mi experiencia abarca el desarrollo de aplicaciones web modernas con React, Next.js, Python (Django) y Laravel, junto con la implementación de arquitecturas backend, integración de servicios y gestión de bases de datos relacionales como PostgreSQL, MySQL y SQL Server.
+
+Actualmente, mi enfoque está orientado a la automatización inteligente y la optimización de procesos empresariales mediante agentes de Inteligencia Artificial, workflows con n8n y soluciones RPA. Me interesa especialmente integrar tecnologías que permitan reducir tareas operativas, mejorar la eficiencia y aportar valor real a las organizaciones.
+
+También cuento con experiencia en administración de infraestructura Cloud y servidores Linux, trabajando con proveedores como AWS, Linode y Hetzner Cloud. He implementado entornos basados en Docker, Nginx Reverse Proxy y configuraciones orientadas a la seguridad, disponibilidad y continuidad de los servicios.
+
+Me motiva aprender, experimentar con nuevas tecnologías y desarrollar soluciones que conecten el software, la infraestructura y la inteligencia artificial para resolver necesidades reales del negocio.
+
+**Áreas de interés:** Cloud Computing | DevOps | Full Stack Development | Inteligencia Artificial | Automatización | RPA | Infraestructura TI.</p>
 
 ## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width ="22"><b> Lenguajes & Herramientas</b>
 
