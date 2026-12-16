@@ -1,17 +1,8 @@
-<!-- HEADER TECNOLÓGICO 3D ALINEADO A LA IZQUIERDA -->
-<div align="left">
-  <a href="https://fcruz.vercel.app/">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:21262D&height=170&section=header&text=Fabi%C3%A1n%20Cruz%20V.&fontSize=42&fontColor=F0F6FC&fontAlign=16&fontAlignY=42&desc=Software%20Engineer%20%7C%20Full%20Stack%20%C2%B7%20Cloud%20%26%20DevOps%20%C2%B7%20AI%20%26%20RPA%20Automation&descSize=15&descColor=D4AF37&descAlign=16&descAlignY=68&animation=fadeIn" width="100%" alt="Fabián Cruz Header" />
-  </a>
-</div>
+## Fabián Cruz V.
 
-<p align="left">
-  <b>Ingeniero en Informática</b> &nbsp;|&nbsp; Arquitectura Full Stack &nbsp;|&nbsp; Infraestructura Cloud & Linux &nbsp;|&nbsp; Agentes de IA & Automatización
-</p>
+**Ingeniero en Informática** &nbsp;|&nbsp; Arquitectura Full Stack &nbsp;|&nbsp; Infraestructura Cloud & Linux &nbsp;|&nbsp; Agentes de IA & Automatización
 
-<p align="left">
-  Diseño y desarrollo soluciones tecnológicas de extremo a extremo que integran arquitectura de software escalable, infraestructura cloud resiliente y flujos de automatización inteligente. Me especializo en construir plataformas web modernas con <b>Python (Django, FastAPI)</b>, <b>PHP (Laravel)</b> y <b>JavaScript/TypeScript (React, Next.js)</b>; administrar servidores <b>Linux</b>, contenedores <b>Docker</b> y entornos cloud (<b>Hetzner, AWS, Linode</b>); e implementar soluciones de <b>IA (LLMs, RAG, MCP), RPA (UiPath) y orquestación con n8n</b> para optimizar procesos operativos reales.
-</p>
+Diseño y desarrollo soluciones tecnológicas de extremo a extremo que integran arquitectura de software escalable, infraestructura cloud resiliente y flujos de automatización inteligente. Me especializo en construir plataformas web modernas con **Python (Django, FastAPI)**, **PHP (Laravel)** y **JavaScript/TypeScript (React, Next.js)**; administrar servidores **Linux**, contenedores **Docker** y entornos cloud (**Hetzner, AWS, Linode**); e implementar soluciones de **IA (LLMs, RAG, MCP), RPA (UiPath) y orquestación con n8n** para optimizar procesos operativos reales.
 
 ---
 
@@ -33,28 +24,19 @@
 
 ---
 
-### Métricas & Actividad de Desarrollo
-
-<p align="left">
-  <img height="155em" src="https://github-readme-stats.vercel.app/api?username=FovCruz&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&bg_color=0D1117&border_color=30363D&title_color=D4AF37&icon_color=D4AF37&text_color=C9D1D9" alt="GitHub Stats" />
-  <img height="155em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FovCruz&layout=compact&langs_count=8&theme=github_dark&bg_color=0D1117&border_color=30363D&title_color=D4AF37&text_color=C9D1D9" alt="Top Languages" />
-</p>
-
----
-
 ### Contacto & Ecosistema Digital
 
 <p align="left">
   <a href="https://fcruz.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/PORTAFOLIO-fcruz.vercel.app-0D1117?style=for-the-badge&logo=vercel&logoColor=D4AF37&labelColor=161B22" alt="Portafolio" />
+    <img src="https://img.shields.io/badge/Portafolio-161B22?style=for-the-badge&logo=vercel&logoColor=D4AF37" alt="Portafolio" />
   </a>
-  <a href="https://wiki.fcruz.dev/" target="_blank">
-    <img src="https://img.shields.io/badge/WIKI_TÉCNICA-wiki.fcruz.dev-0D1117?style=for-the-badge&logo=gitbook&logoColor=D4AF37&labelColor=161B22" alt="Wiki" />
+  <a href="https://krondata.cl/" target="_blank">
+    <img src="https://img.shields.io/badge/Krondata-161B22?style=for-the-badge&logo=globe&logoColor=D4AF37" alt="Krondata" />
   </a>
   <a href="https://www.linkedin.com/in/fabian-osvaldo-cruz" target="_blank">
-    <img src="https://img.shields.io/badge/LINKEDIN-fabian--osvaldo--cruz-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2&labelColor=161B22" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
   </a>
   <a href="mailto:fov.cruz@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-fov.cruz@gmail.com-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=161B22" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
   </a>
 </p>
