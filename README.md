@@ -1,14 +1,17 @@
 
 <a href="https://github.com/Lalit-Kumar-Badhotiya/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=4000&pause=50&color=41FF00&width=435&lines=nombre+=+'Fabian+Cruz';print+(f'Hola+soy+{nombre}!+👋"></a>
-<p align="justify">Soy Ingeniero en Informática, con formación en Arquitectura Cloud y desarrollo Full Stack Python/Django. Cuento con más de dos años de experiencia en desarrollo de soluciones digitales, administración de infraestructura tecnológica y automatización de procesos.
+<p align="justify">
 
-Mi experiencia abarca el desarrollo de aplicaciones web modernas con React, Next.js, Python (Django) y Laravel, junto con la implementación de arquitecturas backend, integración de servicios y gestión de bases de datos relacionales como PostgreSQL, MySQL y SQL Server.
+### 👨‍💻 Hola, soy Fabián Cruz
 
-Actualmente, mi enfoque está orientado a la automatización inteligente y la optimización de procesos empresariales mediante agentes de Inteligencia Artificial, workflows con n8n y soluciones RPA. Me interesa especialmente integrar tecnologías que permitan reducir tareas operativas, mejorar la eficiencia y aportar valor real a las organizaciones.
+Soy Ingeniero en Informática, enfocado en desarrollo Full Stack, Cloud Computing y administración de sistemas.
 
-También cuento con experiencia en administración de infraestructura Cloud y servidores Linux, trabajando con proveedores como AWS, Linode y Hetzner Cloud. He implementado entornos basados en Docker, Nginx Reverse Proxy y configuraciones orientadas a la seguridad, disponibilidad y continuidad de los servicios.
+Me especializo en desarrollar aplicaciones web con **Python/Django, React y Next.js**, administrar infraestructura Linux y Cloud (AWS, Linode y Hetzner), e implementar automatizaciones mediante **n8n, RPA e Inteligencia Artificial**.
 
-Me motiva aprender, experimentar con nuevas tecnologías y desarrollar soluciones que conecten el software, la infraestructura y la inteligencia artificial para resolver necesidades reales del negocio.
+Me interesa construir soluciones tecnológicas que integren software, infraestructura y automatización para resolver problemas reales.
+
+### ⚡ Áreas de interés
+Cloud & DevOps · Full Stack Development · AI Agents · RPA · Automation · System Administration
 
 **Áreas de interés:** Cloud Computing | DevOps | Full Stack Development | Inteligencia Artificial | Automatización | RPA | Infraestructura TI.</p>
 
