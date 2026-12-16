@@ -1,94 +1,97 @@
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3500&pause=1000&color=41FF00&center=true&vCenter=true&width=600&lines=nombre+%3D+'Fabi%C3%A1n+Cruz';print(f'Hola%2C+soy+%7Bnombre%7D!+%F0%9F%91%8B');%23+Full+Stack+%7C+Cloud+%7C+AI+Automation" alt="Typing SVG" />
+  </a>
+</div>
 
-<a href="https://github.com/Lalit-Kumar-Badhotiya/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=4000&pause=50&color=41FF00&width=435&lines=nombre+=+'Fabian+Cruz';print+(f'Hola+soy+{nombre}!+👋"></a>
+<p align="center">
+  <b>Ingeniero en Informática</b> · Full Stack Developer · Cloud & SysAdmin · AI & Automation
+</p>
+
 <p align="justify">
-
-### 👨‍💻 Hola, soy Fabián Cruz
-
-Soy Ingeniero en Informática, enfocado en desarrollo Full Stack, Cloud Computing y administración de sistemas.
-
-Me especializo en desarrollar aplicaciones web con **Python/Django, React y Next.js**, administrar infraestructura Linux y Cloud (AWS, Linode y Hetzner), e implementar automatizaciones mediante **n8n, RPA e Inteligencia Artificial**.
-
-Me interesa construir soluciones tecnológicas que integren software, infraestructura y automatización para resolver problemas reales.
-
-### ⚡ Áreas de interés
-Cloud & DevOps · Full Stack Development · AI Agents · RPA · Automation · System Administration
-
-**Áreas de interés:** Cloud Computing | DevOps | Full Stack Development | Inteligencia Artificial | Automatización | RPA | Infraestructura TI.</p>
-
-## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width ="22"><b> Lenguajes & Herramientas</b>
-
-<p align="center">  <!-- HTML -->
-  <a href="#"><img src="https://img.shields.io/badge/-HTML-05122A?style=flat&logo=html5&logoColor=E34F26" alt="HTML5" /></a>
-  <!-- CSS -->
-  <a href="#"><img src="https://img.shields.io/badge/-CSS-05122A?style=flat&logo=css3&logoColor=1572B6" alt="CSS3" /></a>
-  <!-- Bootstrap -->
-  <a href="#"><img src="https://img.shields.io/badge/-Bootstrap-05122A?style=flat&logo=bootstrap&logoColor=563D7C" alt="Bootstrap" /></a>
-  <!-- Python -->
-  <a href="#"><img src="https://img.shields.io/badge/-Python-05122A?style=flat&logo=python&logoColor=3776AB" alt="Python" /></a>
-  <!-- Django -->
-  <a href="#"><img src="https://img.shields.io/badge/-Django-05122A?style=flat&logo=django&logoColor=092E20" alt="Django" /></a>
-  <!-- SQL -->
-  <a href="#"><img src="https://img.shields.io/badge/-SQL-05122A?style=flat&logo=postgresql&logoColor=4479A1" alt="SQL" /></a>
-  <!-- SQL Developer -->
-  <a href="#"><img src="https://img.shields.io/badge/-SQL_Developer-05122A?style=flat&logo=oracle&logoColor=F80000" alt="SQL Developer" /></a>
-  <!-- WordPress -->
-  <a href="#"><img src="https://img.shields.io/badge/-WordPress-05122A?style=flat&logo=wordpress&logoColor=21759B" alt="WordPress" /></a>
-  <!-- Google Workspace -->
-  <a href="#"><img src="https://img.shields.io/badge/-Google_Workspace-05122A?style=flat&logo=google&logoColor=4285F4" alt="Google Workspace" /></a>
-  <!-- PostgreSQL -->
-  <a href="#"><img src="https://img.shields.io/badge/-PostgreSQL-05122A?style=flat&logo=postgresql&logoColor=336791" alt="PostgreSQL" /></a>
-  <!-- pgAdmin4 -->
-  <a href="#"><img src="https://img.shields.io/badge/-pgAdmin4-05122A?style=flat&logo=postgresql&logoColor=336791" alt="pgAdmin4" /></a>
-  <!-- SQL Server -->
-  <a href="#"><img src="https://img.shields.io/badge/-SQL_Server-05122A?style=flat&logo=microsoft-sql-server&logoColor=CC2927" alt="SQL Server" /></a>
-  <!-- Anaconda -->
-  <a href="#"><img src="https://img.shields.io/badge/-Anaconda-05122A?style=flat&logo=anaconda&logoColor=44A833" alt="Anaconda" /></a>
-  <!-- FileZilla -->
-  <a href="#"><img src="https://img.shields.io/badge/-FileZilla-05122A?style=flat&logo=filezilla&logoColor=BF0000" alt="FileZilla" /></a>
-  <!-- Excel -->
-  <!--<a href="#"><img src="https://img.shields.io/badge/-Excel-05122A?style=flat&logo=microsoft-excel&logoColor=217346" alt="Excel" /></a>-->
-  <!-- Word -->   
-  <!-- <a href="#"><img src="https://img.shields.io/badge/-Word-05122A?style=flat&logo=microsoft-word&logoColor=2B579A" alt="Word" /></a> -->   
-  <!-- Shell -->
-  <a href="#"><img src="https://img.shields.io/badge/-Shell-05122A?style=flat&logo=gnu-bash&logoColor=FFD500" alt="Shell" /></a>
-  <!-- VNC Viewer -->
-  <a href="#"><img src="https://img.shields.io/badge/-VNC_Viewer-05122A?style=flat&logo=realvnc&logoColor=0071C5" alt="VNC Viewer" /></a>
-  <!-- GitHub -->
-  <a href="#"><img src="https://img.shields.io/badge/-GitHub-05122A?style=flat&logo=github&logoColor=181717" alt="GitHub" /></a>
-  <!-- Git -->
-  <a href="#"><img src="https://img.shields.io/badge/-Git-05122A?style=flat&logo=git&logoColor=F05032" alt="Git" /></a>
-  <!-- PowerShell -->
-  <a href="#"><img src="https://img.shields.io/badge/-PowerShell-05122A?style=flat&logo=powershell&logoColor=5391FE" alt="PowerShell" /></a>
-  <!-- PHP -->
-  <a href="#"><img src="https://img.shields.io/badge/-PHP-05122A?style=flat&logo=php&logoColor=777BB4" alt="PHP" /></a>
-  <!-- JavaScript -->
-  <a href="#"><img src="https://img.shields.io/badge/-JavaScript-05122A?style=flat&logo=javascript&logoColor=F7DF1E" alt="JavaScript" /></a>
-  <!-- Sass -->
-  <a href="#"><img src="https://img.shields.io/badge/-Sass-05122A?style=flat&logo=sass&logoColor=CC6699" alt="Sass" /></a>
-  <!-- Figma -->
-  <a href="#"><img src="https://img.shields.io/badge/-Figma-05122A?style=flat&logo=figma&logoColor=F24E1E" alt="Figma" /></a>
-  <!-- Trello -->
-  <a href="#"><img src="https://img.shields.io/badge/-Trello-05122A?style=flat&logo=trello&logoColor=0079BF" alt="Trello" /></a>
-  <!-- Slack -->
-  <a href="#"><img src="https://img.shields.io/badge/-Slack-05122A?style=flat&logo=slack&logoColor=4A154B" alt="Slack" /></a>
-  <!-- Zoho -->
-  <a href="#"><img src="https://img.shields.io/badge/-Zoho-05122A?style=flat&logo=zoho&logoColor=FF0000" alt="Zoho" /></a>
-  <!-- G Suite -->
-  <a href="#"><img src="https://img.shields.io/badge/-G_Suite-05122A?style=flat&logo=google&logoColor=4285F4" alt="G Suite" /></a>
-  <!-- Breeze -->
-  <a href="#"><img src="https://img.shields.io/badge/-Breeze-05122A?style=flat&logo=breeze&logoColor=00BFFF" alt="Breeze" /></a>
-  <!-- RDBMS -->
-  <a href="#"><img src="https://img.shields.io/badge/-RDBMS-05122A?style=flat&logo=postgresql&logoColor=4479A1" alt="RDBMS" /></a>
-  <!-- DBeaver -->
-  <a href="#"><img src="https://img.shields.io/badge/-DBeaver-05122A?style=flat&logo=dbeaver&logoColor=072A45" alt="DBeaver" /></a>
+  Desarrollo soluciones tecnológicas de extremo a extremo que integran arquitectura de software escalable, infraestructura cloud resiliente y flujos de automatización inteligente. Me especializo en construir aplicaciones web modernas con <b>Python (Django)</b> y <b>JavaScript/TypeScript (React, Next.js)</b>, administrar entornos <b>Linux</b> y servidores en la nube (<b>AWS, Hetzner, Linode</b>), e implementar agentes de <b>IA, RPA y orquestación con n8n</b> para optimizar procesos reales de negocio.
 </p>
-<hr>
-<p align="center">
-  Puedes contactarme a través de:<br>
-  <a href="https://fcruz.vercel.app/" target="_blank" >www.fcruz.dev</a><br>
-</p>
-<p align="center">
-<a href="mailto:fov.cruz@gmail.com"><img src="https://img.shields.io/badge/-fov.cruz@gmail.com-c14438?style=flat&logo=gmail&logoColor=white" alt="Gmail" /></a> 
-<a href="https://www.linkedin.com/in/fabian-osvaldo-cruz"><img src="https://img.shields.io/badge/-/fabian--osvaldo--cruz-blue?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> 
-</p
+
 ---
+
+### ⚡ Áreas de Enfoque
+`Full Stack Development` · `Cloud Computing & DevOps` · `Linux SysAdmin` · `AI Agents & LLMs` · `n8n & RPA Automation` · `Database Architecture`
+
+---
+
+### 🛠️ Stack Tecnológico & Herramientas
+
+#### 💻 Frontend & UI/UX
+<p>
+  <img src="https://img.shields.io/badge/React-0D1117?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-0D1117?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-0D1117?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/HTML5-0D1117?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-0D1117?style=flat-square&logo=css3&logoColor=1572B6" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Sass-0D1117?style=flat-square&logo=sass&logoColor=CC6699" alt="Sass" />
+  <img src="https://img.shields.io/badge/Bootstrap-0D1117?style=flat-square&logo=bootstrap&logoColor=7952B3" alt="Bootstrap" />
+  <img src="https://img.shields.io/badge/WordPress-0D1117?style=flat-square&logo=wordpress&logoColor=21759B" alt="WordPress" />
+  <img src="https://img.shields.io/badge/Figma-0D1117?style=flat-square&logo=figma&logoColor=F24E1E" alt="Figma" />
+</p>
+
+#### ⚙️ Backend & Bases de Datos
+<p>
+  <img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/Django-0D1117?style=flat-square&logo=django&logoColor=092E20" alt="Django" />
+  <img src="https://img.shields.io/badge/PHP-0D1117?style=flat-square&logo=php&logoColor=777BB4" alt="PHP" />
+  <img src="https://img.shields.io/badge/PostgreSQL-0D1117?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/SQL_Server-0D1117?style=flat-square&logo=microsoftsqlserver&logoColor=CC2927" alt="SQL Server" />
+  <img src="https://img.shields.io/badge/Oracle_SQL-0D1117?style=flat-square&logo=oracle&logoColor=F80000" alt="Oracle SQL" />
+  <img src="https://img.shields.io/badge/DBeaver-0D1117?style=flat-square&logo=dbeaver&logoColor=382923" alt="DBeaver" />
+  <img src="https://img.shields.io/badge/Anaconda-0D1117?style=flat-square&logo=anaconda&logoColor=44A833" alt="Anaconda" />
+</p>
+
+#### ☁️ Cloud, Sistemas & Scripting
+<p>
+  <img src="https://img.shields.io/badge/AWS-0D1117?style=flat-square&logo=amazonaws&logoColor=FF9900" alt="AWS" />
+  <img src="https://img.shields.io/badge/Linux-0D1117?style=flat-square&logo=linux&logoColor=FCC624" alt="Linux" />
+  <img src="https://img.shields.io/badge/Hetzner-0D1117?style=flat-square&logo=hetzner&logoColor=D50C2D" alt="Hetzner" />
+  <img src="https://img.shields.io/badge/Linode-0D1117?style=flat-square&logo=linode&logoColor=00A95C" alt="Linode" />
+  <img src="https://img.shields.io/badge/Vercel-0D1117?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="https://img.shields.io/badge/Bash_/_Shell-0D1117?style=flat-square&logo=gnubash&logoColor=4EAA25" alt="Bash" />
+  <img src="https://img.shields.io/badge/PowerShell-0D1117?style=flat-square&logo=powershell&logoColor=5391FE" alt="PowerShell" />
+  <img src="https://img.shields.io/badge/Git-0D1117?style=flat-square&logo=git&logoColor=F05032" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+</p>
+
+#### 🤖 Automatización, IA & Gestión
+<p>
+  <img src="https://img.shields.io/badge/n8n-0D1117?style=flat-square&logo=n8n&logoColor=EA4B71" alt="n8n" />
+  <img src="https://img.shields.io/badge/AI_Agents-0D1117?style=flat-square&logo=openai&logoColor=412991" alt="AI Agents" />
+  <img src="https://img.shields.io/badge/RPA-0D1117?style=flat-square&logo=robotframework&logoColor=00C0B5" alt="RPA" />
+  <img src="https://img.shields.io/badge/Google_Workspace-0D1117?style=flat-square&logo=google&logoColor=4285F4" alt="Google Workspace" />
+  <img src="https://img.shields.io/badge/Trello-0D1117?style=flat-square&logo=trello&logoColor=0079BF" alt="Trello" />
+  <img src="https://img.shields.io/badge/Slack-0D1117?style=flat-square&logo=slack&logoColor=4A154B" alt="Slack" />
+  <img src="https://img.shields.io/badge/Zoho-0D1117?style=flat-square&logo=zoho&logoColor=C8202F" alt="Zoho" />
+</p>
+
+---
+
+### 📊 Actividad en GitHub
+
+<div align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=FovCruz&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=41FF00&icon_color=41FF00" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FovCruz&layout=compact&langs_count=8&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=41FF00" />
+</div>
+
+---
+
+### 📫 Contacto & Portafolio
+
+<p align="center">
+  <a href="https://fcruz.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portafolio_Web-fcruz.vercel.app-41FF00?style=for-the-badge&logo=vercel&logoColor=black" alt="Portafolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/fabian-osvaldo-cruz" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Fabián_Cruz-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:fov.cruz@gmail.com">
+    <img src="https://img.shields.io/badge/Email-fov.cruz@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
