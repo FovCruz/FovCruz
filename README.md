@@ -1,6 +1,6 @@
 <div align="left">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3500&pause=1000&color=41FF00&center=true&vCenter=true&width=600&lines=nombre+%3D+'Fabi%C3%A1n+Cruz';print(f'Hola%2C+soy+%7Bnombre%7D!+%F0%9F%91%8B');%23+Full+Stack+%7C+Cloud+%7C+AI+Automation" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3500&pause=1000&color=41FF00&center=true&vleft=true&width=600&lines=nombre+%3D+'Fabi%C3%A1n+Cruz';print(f'Hola%2C+soy+%7Bnombre%7D!+%F0%9F%91%8B');%23+Full+Stack+%7C+Cloud+%7C+AI+Automation" alt="Typing SVG" />
   </a>
 </div>
 
@@ -14,7 +14,7 @@
 
 ---
 
-### - Áreas de Enfoque
+###  Áreas de Enfoque
 `Full Stack Development` · `Cloud Computing & DevOps` · `Linux SysAdmin` · `AI Agents & LLMs` · `n8n & RPA Automation` · `Database Architecture`
 
 ---
