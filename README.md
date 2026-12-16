@@ -1,10 +1,10 @@
-<div align="center">
+<div align="left">
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3500&pause=1000&color=41FF00&center=true&vCenter=true&width=600&lines=nombre+%3D+'Fabi%C3%A1n+Cruz';print(f'Hola%2C+soy+%7Bnombre%7D!+%F0%9F%91%8B');%23+Full+Stack+%7C+Cloud+%7C+AI+Automation" alt="Typing SVG" />
   </a>
 </div>
 
-<p align="center">
+<p align="left">
   <b>Ingeniero en Informática</b> · Full Stack Developer · Cloud & SysAdmin · AI & Automation
 </p>
 
@@ -14,14 +14,14 @@
 
 ---
 
-### ⚡ Áreas de Enfoque
+### - Áreas de Enfoque
 `Full Stack Development` · `Cloud Computing & DevOps` · `Linux SysAdmin` · `AI Agents & LLMs` · `n8n & RPA Automation` · `Database Architecture`
 
 ---
 
-### 🛠️ Stack Tecnológico & Herramientas
+###  Stack Tecnológico & Herramientas
 
-#### 💻 Frontend & UI/UX
+####  Frontend & UI/UX
 <p>
   <img src="https://img.shields.io/badge/React-0D1117?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Next.js-0D1117?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
@@ -35,7 +35,7 @@
   <img src="https://img.shields.io/badge/Figma-0D1117?style=flat-square&logo=figma&logoColor=F24E1E" alt="Figma" />
 </p>
 
-#### ⚙️ Backend & Bases de Datos
+####  Backend & Bases de Datos
 <p>
   <img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
   <img src="https://img.shields.io/badge/Django-0D1117?style=flat-square&logo=django&logoColor=092E20" alt="Django" />
@@ -47,7 +47,7 @@
   <img src="https://img.shields.io/badge/Anaconda-0D1117?style=flat-square&logo=anaconda&logoColor=44A833" alt="Anaconda" />
 </p>
 
-#### ☁️ Cloud, Sistemas & Scripting
+####  Cloud, Sistemas & Scripting
 <p>
   <img src="https://img.shields.io/badge/AWS-0D1117?style=flat-square&logo=amazonaws&logoColor=FF9900" alt="AWS" />
   <img src="https://img.shields.io/badge/Linux-0D1117?style=flat-square&logo=linux&logoColor=FCC624" alt="Linux" />
@@ -60,7 +60,7 @@
   <img src="https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
 </p>
 
-#### 🤖 Automatización, IA & Gestión
+####  Automatización, IA & Gestión
 <p>
   <img src="https://img.shields.io/badge/n8n-0D1117?style=flat-square&logo=n8n&logoColor=EA4B71" alt="n8n" />
   <img src="https://img.shields.io/badge/AI_Agents-0D1117?style=flat-square&logo=openai&logoColor=412991" alt="AI Agents" />
@@ -70,16 +70,6 @@
   <img src="https://img.shields.io/badge/Slack-0D1117?style=flat-square&logo=slack&logoColor=4A154B" alt="Slack" />
   <img src="https://img.shields.io/badge/Zoho-0D1117?style=flat-square&logo=zoho&logoColor=C8202F" alt="Zoho" />
 </p>
-
----
-
-### 📊 Actividad en GitHub
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=FovCruz&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=41FF00&icon_color=41FF00" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FovCruz&layout=compact&langs_count=8&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=41FF00" />
-</div>
-
 ---
 
 ### 📫 Contacto & Portafolio
